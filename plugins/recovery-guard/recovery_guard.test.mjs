@@ -45,3 +45,9 @@ test("adds its working rules once", async () => {
   assert.equal(ev.system.length, 1);
   dispose();
 });
+
+test("knows OpenCode 2.6.7's own name for an empty reply", async () => {
+  const { isTerminalProviderError } = await import("./guard_core.mjs");
+  assert.equal(isTerminalProviderError("empty-response", "Response remained empty after two continuations"), true);
+  assert.equal(isTerminalProviderError("provider.network", "ECONNRESET"), false);
+});
