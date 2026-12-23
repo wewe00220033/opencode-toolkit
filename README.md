@@ -13,9 +13,12 @@ Add-ons for [OpenCode](https://opencode.ai) 2. Each folder in `plugins/` works a
 | [action-first-guard](plugins/action-first-guard) | Nudges a model that says "let me check…" and then stops without doing anything. |
 | [recovery-guard](plugins/recovery-guard) | When a provider returns an empty or blocked reply: stops the useless retries and offers go back, compact or end. |
 | [proxy-retry-guard](plugins/proxy-retry-guard) | For your own model proxy: waits as long as the proxy asks instead of retrying blindly. |
+| [image-reader](plugins/image-reader) | Lets text-only models work with pictures and PDFs: vision models you choose read them, and the text goes to your model. |
+| [voice-bridge](plugins/voice-bridge) | Attach a voice note and the model gets the words. You choose the transcription service. |
+| [empty-reply-guard](plugins/empty-reply-guard) | When a reply comes back empty or blocked: stops, and one card lets you go back and edit, or end the chat. |
 | [cairo-clock-footer](plugins/cairo-clock-footer) | Cairo time under every reply, plus an optional yellow and blue theme. |
 
-They use OpenCode's official plugin hooks only. No OpenCode file is changed, there is nothing to build, and nothing is sent anywhere. Messages shown in the chat are mostly in Egyptian Arabic.
+They use OpenCode's official plugin hooks only. No OpenCode file is changed, there is nothing to build, and nothing is sent anywhere, except by `image-reader` and `voice-bridge`, which send your pictures and voices to the services you name. Messages shown in the chat are mostly in Egyptian Arabic.
 
 ## Install
 
@@ -41,7 +44,7 @@ To remove an add-on, delete its line or its folder.
 
 ## Tests
 
-`node --test` runs all of them offline. Node 24 or newer. All eight add-ons were also loaded in OpenCode 2.6.7 on Windows with a fake model. Other systems have not been tried.
+`node --test` runs all of them offline. Node 24 or newer. All eleven add-ons were also loaded in OpenCode 2.6.7 on Windows with a fake model. Other systems have not been tried.
 
 ## Licence
 

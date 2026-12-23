@@ -1,0 +1,40 @@
+{
+  "plugin_id": "empty-reply-guard",
+  "target_provider": "",
+  "terminal_codes": [
+    "content_policy_block",
+    "response_interrupted",
+    "message_not_sent",
+    "region_unavailable",
+    "empty_response",
+    "stream_aborted",
+    "upstream_blocked",
+    "sandbox_hijack"
+  ],
+  "card_title": "رد فاضي أو حظر محتوى",
+  "card_header": "الإجراء المطلوب",
+  "option_revert": {
+    "value": "revert_edit",
+    "label": "الرجوع للخطوة السابقة وإعادة الصياغة",
+    "description": "التراجع لآخر نقطة سليمة واستعادة نص السؤال للتعديل أو تغيير الصيغة أو تبديل الموديل"
+  },
+  "option_end": {
+    "value": "end_session",
+    "label": "إنهاء المحادثة",
+    "description": "إزالة الخطوة الفاشلة والعودة لآخر نقطة سليمة مع رسالة إنهاء من OpenCode"
+  },
+  "completion_notice": "✅ تم تنظيف الخطوة الفاشلة والعودة لآخر نقطة سليمة. انتهت المحادثة بناءً على اختيارك دون أي استهلاك إضافي من الرصيد.",
+  "fallback_notice_template": "⚠️ تعذّر إكمال رد المزود ({error_code}). تم إيقاف التكرار التلقائي حفاظاً على الرصيد.\n\nاختر يدوياً: يمكنك استخدام التراجع (Undo) لتعديل نصك أو تبديل الموديل، أو إنهاء المحادثة.\n\n📝 نص رسالتك الأصلية للمراجعة والنسخ:\n> {prompt_preview}",
+  "form_poll_interval_ms": 350,
+  "form_wait_timeout_ms": 900000,
+  "max_handled_ids": 300,
+  "desktop_ui_grace_ms": 1200,
+  "ui_dedupe_window_ms": 15000,
+  "event_types": [
+    "session.execution.failed",
+    "session.execution.succeeded",
+    "form.created",
+    "session.revert.staged"
+  ],
+  "log_file_name": "empty_reply_guard.log"
+}
