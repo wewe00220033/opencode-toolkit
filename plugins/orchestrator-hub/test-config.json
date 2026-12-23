@@ -1,0 +1,20 @@
+{
+  "defaultModel": "my-proxy/acme/main-model",
+  "fallbackModel": "team-host/manager-model",
+  "presidentModel": "team-host/manager-model",
+  "managerModel": "team-host/fast-model",
+  "probePorts": [
+    8026,
+    8030
+  ],
+  "livenessPorts": [
+    8030
+  ],
+  "bannedPorts": [
+    8025,
+    8037
+  ],
+  "protectedFolders": [
+    "D:/work/sandbox"
+  ]
+}

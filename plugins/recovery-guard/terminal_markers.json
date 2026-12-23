@@ -1,0 +1,29 @@
+{
+  "default_empty_message": "The model provider blocked this response or returned no output. Try again.",
+  "terminal_codes": [
+    "provider_blocked",
+    "content_policy_block",
+    "response_interrupted",
+    "empty_response",
+    "stream_aborted",
+    "upstream_blocked",
+    "provider.content-filter",
+    "stream_incomplete",
+    "stream_timeout_empty"
+  ],
+  "terminal_phrases": [
+    "the model provider blocked this response",
+    "provider_terminal_error",
+    "provider_blocked",
+    "stream ended incomplete",
+    "no_done_marker",
+    "content_policy",
+    "content policy",
+    "content-filter",
+    "empty_response",
+    "empty_after_parse",
+    "upstream_blocked",
+    "safety_policy",
+    "refused by safety"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "core_four_team": [
+    "my-proxy/acme/main-model",
+    "review-host/review-model"
+  ],
+  "models": {
+    "my-proxy/acme/main-model": {
+      "roles": [
+        "orchestrator",
+        "executor"
+      ],
+      "vision": false,
+      "image_gen": false,
+      "role": "orchestrator_primary",
+      "max_safe_concurrency": 2,
+      "strengths": "Coding and patch editing"
+    },
+    "team-host/manager-model": {
+      "roles": [
+        "manager",
+        "researcher"
+      ],
+      "vision": true,
+      "image_gen": false,
+      "max_safe_concurrency": 2,
+      "strengths": "Coordination and research"
+    },
+    "review-host/review-model": {
+      "roles": [
+        "reviewer"
+      ],
+      "vision": false,
+      "image_gen": false,
+      "max_safe_concurrency": 1,
+      "strengths": "Careful review"
+    },
+    "vision-host/vision-model": {
+      "roles": [
+        "visual_judge"
+      ],
+      "vision": true,
+      "image_gen": false,
+      "max_safe_concurrency": 1,
+      "strengths": "Reads images"
+    },
+    "image-host/image-model": {
+      "roles": [
+        "image_generator"
+      ],
+      "vision": true,
+      "image_gen": true,
+      "max_safe_concurrency": 1,
+      "strengths": "Makes and reads images"
+    },
+    "image-host/text-model": {
+      "roles": [
+        "fallback_text"
+      ],
+      "vision": false,
+      "image_gen": false,
+      "max_safe_concurrency": 1,
+      "strengths": "Light text work"
+    }
+  }
+}

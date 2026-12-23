@@ -1,0 +1,7 @@
+id = "turn-review"
+name = "Turn Review — مراجعة التعديلات"
+version = "1.4.0"
+contract = "1.22"
+entry = "init.js"
+description = "Shows what each reply changed, in red and green, and the steps it finished, inside the chat. Works with or without Git and for every provider."
+capabilities = ["server-rpc"]

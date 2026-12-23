@@ -1,0 +1,10 @@
+{
+  "name": "turn-review",
+  "version": "1.4.0",
+  "description": "OpenCode: live steps every model has to write, and a red/green review of what each reply changed, inside the chat, with or without Git, for every provider",
+  "license": "MIT",
+  "type": "module",
+  "exports": { ".": "./index.js", "./gui-experimental": "./gui/plugin.toml" },
+  "files": ["index.js", "core.mjs", "steps.mjs", "gui", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test" }
+}

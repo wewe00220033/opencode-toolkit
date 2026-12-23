@@ -1,0 +1,10 @@
+*.log
+node_modules/
+*.bak
+*.bak_*
+.env
+.env.*
+# your own settings stay on your computer
+plugins/orchestrator-hub/config.json
+plugins/orchestrator-hub/model_capabilities.json
+plugins/orchestrator-hub/capabilities-cache.json

@@ -1,0 +1,10 @@
+{
+  "defaultModel": "my-proxy/acme/main-model",
+  "fallbackModel": "",
+  "presidentModel": "",
+  "managerModel": "",
+  "probePorts": [],
+  "livenessPorts": [],
+  "bannedPorts": [],
+  "protectedFolders": []
+}
